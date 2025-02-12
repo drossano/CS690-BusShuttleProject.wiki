@@ -5,4 +5,4 @@ We create a software that helps increase/decrease bus shuttle frequency based on
 
 ### Use Cases
 * UC1: Collect passenger data
- * [FR2: A driver shall clock in](https://github.com/drossano/CS690-BusShuttleProject/issues/1)
+    * [FR2: A driver shall clock in](https://github.com/drossano/CS690-BusShuttleProject/issues/1)
